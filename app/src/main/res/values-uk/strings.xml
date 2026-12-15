@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="action_apply">
+        <item quantity="one">Застосувати</item>
+        <item quantity="few">Застосувати</item>
+        <item quantity="many">Застосувати</item>
+        <item quantity="other">Застосувати</item>
+    </plurals>
+    <string name="action_back">Назад</string>
+    <string name="action_cancel">Скасувати</string>
+    <string name="action_clear">Очистити</string>
+    <string name="action_clear_all_cache">Очистити кеш</string>
+    <string name="action_clear_all_cache_description">Видаляє тимчасові файли</string>
+    <string name="action_clear_all_data">Очистити всі дані</string>
+    <string name="action_clear_all_data_description">Скидає всі налаштування та дані — використовуйте обережно</string>
+</resources>

@@ -1,5 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="action_apply">Apply</string>
+    <plurals name="action_apply">
+        <item quantity="one">Apply</item>
+    </plurals>
     <string name="action_back">Back</string>
     <string name="action_cancel">Cancel</string>
     <string name="action_clear">Clear</string>
@@ -320,25 +323,17 @@
     <string name="setting_third_party_cookies">Allow third-party cookies</string>
     <string name="setting_third_party_cookies_description">May be required for some logins</string>
     <string name="setting_restore">Restore Settings</string>
-
     <string name="setting_backup">Backup Settings</string>
     <string name="setting_backup_description">Save current settings to a JSON file</string>
-
     <string name="setting_backup_failed">Backup failed</string>
     <string name="setting_backup_success">Backup successful</string>
-
     <string name="setting_restore_failed">Restore failed</string>
     <string name="setting_restore_success">Settings restored successfully</string>
-
-
     <string name="setting_backup_restore">Backup &amp; Restore</string>
-
     <string name="setting_restore_message">This will overwrite all current settings with the ones from the backup file. Are you sure?</string>
     <string name="setting_restore_description">Import settings from a JSON file</string>
-
     <string name="setting_check_app_updates">Check for app updates</string>
     <string name="setting_check_app_updates_description">Automatically check for new versions every 3 days</string>
-
     <string name="setting_update_frequency">Update frequency</string>
     <string name="setting_update_frequency_description">How often to check for updates</string>
     <string name="share_link_description">Share via other apps</string>
