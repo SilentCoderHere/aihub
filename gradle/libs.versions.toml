@@ -1,6 +1,6 @@
 [versions]
 adaptive = "1.3.0"
-agp = "9.4.0-rc02"
+agp = "9.5.3"
 coreSplashscreen = "1.2.0"
 gson = "2.14.0"
 kotlin = "2.4.10"
